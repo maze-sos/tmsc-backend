@@ -18,7 +18,15 @@ export async function bootstrap() {
     }),
   );
 
-  app.enableCors();
+  app.enableCors({
+    origin: [
+      'https://admin.machineandskills.com',
+      'https://machineandskills.com',
+      /^http:\/\/localhost:\d+$/,
+    ],
+    methods: 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS',
+    credentials: true,
+  });
 
   app.useStaticAssets(
     process.env.VERCEL
