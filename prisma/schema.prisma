@@ -123,12 +123,13 @@ model Booking {
 
 model Contact {
   id           String   @id @default(cuid())
-  audienceType String
+  intendedUse  String
   name         String
   email        String
   phone        String
   organization String?
-  message      String
+  location     String
+  description  String
   briefFileUrl String?
   status       Status   @default(NEW)
   createdAt    DateTime @default(now())

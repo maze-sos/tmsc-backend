@@ -12,8 +12,9 @@ describe('ContactController', () => {
     email: 'john@test.com',
     phone: '+1234567890',
     organization: 'Test Company',
-    audienceType: 'Corporate',
-    message: 'Test contact',
+    intendedUse: 'Corporate',
+    location: 'New York',
+    description: 'Test contact description',
     briefFileUrl: null,
     status: Status.NEW,
     createdAt: new Date(),
@@ -55,8 +56,9 @@ describe('ContactController', () => {
         email: 'jane@test.com',
         phone: '+9876543210',
         organization: 'New Company',
-        audienceType: 'Corporate',
-        message: 'New contact',
+        intendedUse: 'Corporate',
+        location: 'California',
+        description: 'New contact description',
       };
 
       mockContactService.create.mockResolvedValue({

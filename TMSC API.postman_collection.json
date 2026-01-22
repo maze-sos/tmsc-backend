@@ -2417,13 +2417,13 @@
 					"response": []
 				},
 				{
-					"name": "Submit Contact Form",
+					"name": "Submit Centre Use & Deployment Enquiry",
 					"request": {
 						"method": "POST",
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"audienceType\": \"Partner\",\n    \"name\": \"Alice Green\",\n    \"email\": \"alice.green@example.com\",\n    \"phone\": \"+5544332211\",\n    \"organization\": \"Green Tech\",\n    \"message\": \"General inquiry.\",\n    \"briefFileUrl\": null\n}",
+							"raw": "{\n    \"intendedUse\": \"Exploring centre sponsorship or partnership\",\n    \"name\": \"Alice Green\",\n    \"email\": \"alice.green@example.com\",\n    \"phone\": \"+5544332211\",\n    \"organization\": \"Green Tech\",\n    \"location\": \"California, USA\",\n    \"description\": \"Describe what you want to do in a few sentences.\",\n    \"briefFileUrl\": null\n}",
 							"options": {
 								"raw": {
 									"language": "json"
