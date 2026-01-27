@@ -589,20 +589,13 @@
 						"method": "GET",
 						"header": [],
 						"url": {
-							"raw": "{{baseUrl}}/admin/gallery-groups?productId=",
+							"raw": "{{baseUrl}}/admin/gallery-groups",
 							"host": [
 								"{{baseUrl}}"
 							],
 							"path": [
 								"admin",
 								"gallery-groups"
-							],
-							"query": [
-								{
-									"key": "productId",
-									"value": "",
-									"description": "Optional: Filter by product ID"
-								}
 							]
 						}
 					},
@@ -625,7 +618,7 @@
 						"header": [],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"title\": \"New Group\",\n    \"description\": \"Group description\",\n    \"productId\": \"product-cuid\",\n    \"order\": 0\n}",
+							"raw": "{\n    \"title\": \"New Group\",\n    \"description\": \"Group description\",\n    \"order\": 0\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -2541,7 +2534,7 @@
 	"variable": [
 		{
 			"key": "baseUrl",
-			"value": "http://localhost:3000",
+			"value": "http://localhost:3000/api",
 			"type": "string"
 		},
 		{
